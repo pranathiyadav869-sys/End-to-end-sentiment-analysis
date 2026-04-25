@@ -164,7 +164,7 @@ NLP_Project/
 
 ## 👨‍💻 Author
 
-**Siri Nandini Alanka**
+**Bandi Pranathi**
 
 ---
 
@@ -179,4 +179,4 @@ NLP_Project/
 
 ## Google colab link
 
-https://colab.research.google.com/drive/1SP4T0LAaIsQkrgofREyPrgBVZwbWB3GE?usp=sharing
+https://colab.research.google.com/drive/1DTN4ye9geIvbBiaKnk-iI6uzF3siMq5l?usp=sharing
